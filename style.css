@@ -1,0 +1,10 @@
+cat > style.css << 'EOF'
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+}
+
+h1 {
+  color: darkblue;
+}
+EOF
